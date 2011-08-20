@@ -11,6 +11,7 @@ Sastojci
 * 6 žlica šećera
 * 3 žlice kakaa
 * 6 bjelanjaka
+
 * oko 1,5 kg banana
 
 #### Krema
