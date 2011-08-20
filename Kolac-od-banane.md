@@ -54,7 +54,7 @@ Postupak
     putar ------------------------------------------+             |
                                                                   |
                      šlag                                         |
-    slatko vrhnje -------------                          ohladiti |
+    slatko vrhnje --------―――-˥                          ohladiti |
                               |                     (u hladnjaku) |
     čokoladne mrvice          |                                   |
                |              |                                   |
