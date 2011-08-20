@@ -65,4 +65,4 @@ Postupak
 
 #### Napomena
 
-Upotrijebiti duboku tepsiju, *nije* ju potrebno premazati putrom
+Upotrijebiti duboku tepsiju, *ne* ju premazati putrom (inače se biskvit stisne u sredini).
