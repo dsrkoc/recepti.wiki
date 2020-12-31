@@ -10,6 +10,7 @@ Sastojci
 * 6 žumanjaka
 * 6 žlica šećera
 * 3 žlice kakaa
+* 3 žlice brašna
 * 6 bjelanjaka
 
 * oko 1,5 kg banana
@@ -34,6 +35,7 @@ Postupak
     žumanjci \    izmiješati
     šećer     >--------------------> peći na 180°C, 20-30 min. ---+
     kakao    /            ^                                       |
+    brašno  /             |                                       |
                           |                                       |
                   snijeg  |                              ohladiti |
     bjelanjci ------------+                                       |
